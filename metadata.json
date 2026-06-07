@@ -1,0 +1,6 @@
+{
+  "name": "Serenity",
+  "description": "Pemantau emosional mandiri, Sahabat AI tempat curhat, dan ruang aktivitas kesehatan mental yang teduh harian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

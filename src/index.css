@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4A6741; /* Moss Green from design */
+  --color-on-primary: #ffffff;
+  --color-primary-container: #E9F0E9; /* Warm clean light moss block background */
+  --color-on-primary-container: #1A231A; /* Dark charcoal-green */
+  
+  --color-secondary: #5C6B5C; /* Slate leafy green */
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #F2F4F2; /* Soft gray-green contrast block */
+  --color-on-secondary-container: #2D362D;
+
+  --color-tertiary: #F2F4F2;
+  --color-background: #F7F9F7; /* Warm safe aesthetic light-green/grey off-white background */
+  --color-on-background: #2D362D;
+  --color-surface: #ffffff;
+  --color-on-surface: #1A231A;
+  --color-surface-variant: #E0E5E0;
+  --color-on-surface-variant: #5C6B5C;
+  
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-sans);
+  overscroll-behavior-y: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Glassmorphism/Bento Card custom styling */
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid #E0E5E0;
+  box-shadow: 0 4px 20px rgba(74, 103, 65, 0.03);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid #E0E5E0;
+}
+
+/* Elegant breathing animations */
+.breath-in-out {
+  animation: breathe 8s infinite ease-in-out;
+}
+
+@keyframes breathe {
+  0%, 100% {
+    transform: scale(0.9);
+    opacity: 0.6;
+    background-color: rgba(17, 92, 82, 0.15);
+  }
+  45%, 55% {
+    transform: scale(1.15);
+    opacity: 1;
+    background-color: rgba(17, 92, 82, 0.4);
+  }
+}
+
+/* Custom typing dot flash */
+@keyframes dot-flashing {
+  0% { opacity: 0.3; }
+  50% { opacity: 1; }
+  100% { opacity: 0.3; }
+}
+
+.dot-flashing {
+  animation: dot-flashing 1s infinite linear alternate;
+}
+.dot-flashing:nth-child(2) { animation-delay: 0.2s; }
+.dot-flashing:nth-child(3) { animation-delay: 0.4s; }
+
+/* Thin elegant custom scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(17, 92, 82, 0.15);
+  border-radius: 99px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(17, 92, 82, 0.3);
+}
